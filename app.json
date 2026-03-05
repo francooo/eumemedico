@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Eu Me Medico",
+    "slug": "eu-me-medico",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f6f8f7"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.eumemedico.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#2beeba",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "package": "com.eumemedico.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#2beeba"
+        }
+      ]
+    ]
+  }
+}
